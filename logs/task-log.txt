@@ -1,0 +1,6 @@
+[2025-02-10T13:24:53.855Z] Task Created: ID=1, Title="הנה המשימה שלי,Status=incomplete"
+[2025-02-10T13:24:58.980Z] Task Deleted: ID=1, Title="הנה המשימה שלי,Status="incomplete"
+[2025-11-20T13:07:18.559Z] Task Created: ID=39, Title="לא לשכח לעשות שיעורי בית,Status=incomplete"
+[2025-11-20T13:07:36.526Z] Task Updated: ID=38, Title="I my name is lelly and now i wona write in English bicouse of its cool", Status="completed"
+[2025-11-20T13:07:39.258Z] Task Deleted: ID=36, Title=" ללי מצליחה,Status="completed"
+[2025-11-20T13:07:42.691Z] Task Updated: ID=39, Title="לא לשכח לעשות שיעורי בית", Status="completed"
